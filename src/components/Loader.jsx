@@ -24,7 +24,7 @@ const Loader = () => {
     <div
       className="flex-1 text-center text-white font-semibold text-lg relative animate-pulse"
     >
-      <div className="text-xl">Loading...</div>
+      <div className="text-xl">Loading.....</div>
     </div>
 
     <div className="absolute w-full bottom-0 left-0 bg-[#333333] h-1 rounded-t-xl">

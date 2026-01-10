@@ -23,7 +23,7 @@ const Navbar = ({className}) => {
     <Wrapper>
   <div className="navbar shadow-sm">
   <div className="flex-1">
-    <a className="btn btn-ghost text-xl">KP news</a>
+    <a className="btn btn-ghost text-xl">TrueLine</a>
   </div>
   <div className="flex gap-2">
     <input onChange={searchNews} type="text" placeholder="Search" className="input input-bordered w-24 md:w-auto" />
